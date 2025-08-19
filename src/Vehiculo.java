@@ -16,7 +16,7 @@ public class Vehiculo {
 
     // Metodo
     public void acelerar() {
-        System.out.println("Acelerando");
+        System.out.println("Acelerando.");
     }
 
     public void frenar() {
